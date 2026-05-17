@@ -1,0 +1,18 @@
+<resources>
+
+    <color name="purple_200">#7C4DFF</color>
+    <color name="purple_500">#5E35B1</color>
+    <color name="purple_700">#4527A0</color>
+
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+
+    <color name="black">#121212</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="background">#1E1E1E</color>
+    <color name="card">#2A2A2A</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="green">#4CAF50</color>
+
+</resources>
